@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Plan de Mejoramiento Taller de Automatización</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f4f6f8;
+      color: #333;
+    }
+    header {
+      background-color: #800400;
+      color: white;
+      text-align: center;
+      padding: 1.5em 0;
+    }
+    nav {
+      background-color: #7a0000;
+      padding: 0.5em;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #ffd700;
+    }
+    section {
+      background: white;
+      margin: 20px auto;
+      padding: 25px;
+      border-radius: 10px;
+      max-width: 900px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #8a0202;
+      border-bottom: 2px solid #8d0202;
+      padding-bottom: 5px;
+    }
+    img {
+      display: block;
+      margin: 15px auto;
+      max-width: 100%;
+      border-radius: 8px;
+    }
+    footer {
+      text-align: center;
+      background-color: #910101;
+      color: white;
+      padding: 1em;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Plan de Mejoramiento Taller de Automatización</h1>
+  <p>Medición de la calidad del aire con Arduino y conexión Bluetooth</p>
+</header>
+
+<nav>
+  <a href="#inicio">Inicio</a>
+  <a href="#componentes">Componentes</a>
+  <a href="#aplicacion">Aplicación</a>
+  <a href="#conclusiones">Conclusiones</a>
+</nav>
+
+<section id="inicio">
+  <h2>Inicio</h2>
+  <p><strong>Juan Sebastian Neira Franco 1107</strong></p>
+  <p>
+    Este proyecto tiene como objetivo medir la calidad del aire utilizando un sistema automatizado basado en una placa Arduino. 
+    Se emplean sensores de gas y un módulo Bluetooth que permite enviar los datos obtenidos a una aplicación móvil creada con App Inventor. 
+    De esta manera, se puede monitorear la contaminación del aire en tiempo real desde el celular.
+  </p>
+  <img src="imagenes/arduino1.png" alt="Arduino">
+</section>
+
+<section id="componentes">
+  <h2>Componentes</h2>
+  <p>
+    El sistema automatizado está compuesto por un <strong>Arduino Uno</strong>, un <strong>sensor de gas MQ-135</strong> para detectar la concentración de gases contaminantes en el aire,
+    y un <strong>módulo Bluetooth HC-05</strong> que transmite los datos a un dispositivo móvil.
+  </p>
+
+  <h3>Componentes utilizados:</h3>
+  <ul>
+    <li>Placa Arduino Uno</li>
+    <li>Sensor de calidad del aire MQ-135</li>
+    <li>Módulo Bluetooth HC-05</li>
+    <li>Cables de conexión</li>
+    <li>Fuente de alimentación</li>
+  </ul>
+
+  <h3>Conexión:</h3>
+  <p>
+    El sensor MQ-135 se conecta a una entrada analógica del Arduino, mientras que el módulo Bluetooth se conecta a los pines RX y TX. 
+    Los valores detectados por el sensor son leídos por el microcontrolador y enviados de manera inalámbrica al celular.
+  </p>
+  <img src="imagenes/diagrama1.jpg" alt="Diagrama de conexión del sistema">
+
+  <h3>Programación:</h3>
+  <p>
+    El código del Arduino está programado para leer los valores analógicos del sensor MQ-135, convertirlos a una escala comprensible de calidad del aire,
+    y transmitirlos por el puerto serie al módulo Bluetooth. 
+    Desde App Inventor, la aplicación recibe estos datos y los muestra en pantalla de forma visual y sencilla.
+  </p>
+  <img src="imagenes/Codigo1.PNG" alt="Codigo arduino">
+</section>
+
+<section id="aplicacion">
+  <h2>Aplicación</h2>
+  <p>
+    En esta sección se presentan las evidencias de la aplicación desarrollada en App Inventor. 
+    La aplicación deberia mostrar los datos recibidos desde el Arduino en tiempo real, indicando si la calidad del aire es buena, moderada o mala.
+    Pude hacer toda la parte del diseño los botones y añadir la conectividad bluetooth pero en la parte del diagrama de bloques no lo logre terminar
+    ya que busque indicaciones y no servian, los bloques no encajaban en donde tenian que ir.
+  </p>
+
+  <h3>Capturas de la aplicación:</h3>
+  <img src="imagenes/aplicacion1.PNG" alt="Captura de App Inventor">
+  <img src="imagenes/aplicacion2.PNG" alt="Bloques">
+
+  <p> 
+  </p>
+</section>
+
+<section id="conclusiones">
+  <h2>Conclusiones</h2>
+  <p>
+    <p>
+  Aunque no nos fue posible a mi compañero y a mi realizar la conexión física entre el Arduino y los sensores debido a la falta de recursos económicos, tiempo y disponibilidad de componentes, 
+  el desarrollo de este proyecto me permitió aprender y fortalecer mis conocimientos en el uso de App Inventor, especialmente en la parte de visual y el diseño de la aplicación.
+  Considero que este proyecto es una idea muy interesante y con gran potencial, ya que permite aplicar la automatización para el cuidado del medio ambiente.
+  Me hubiera gustado poder completarlo completamente con los materiales, pero aun así fue una experiencia de aprendizaje valiosa que me motivó a seguir explorando el mundo de la electrónica y la programación.
+</p>
+
+  </p>
+</section>
+
+<footer>
+  <p>Proyecto de Automatización Sistema de Medición de Calidad del Aire Juan Neira</p>
+</footer>
+
+</body>
+</html>
